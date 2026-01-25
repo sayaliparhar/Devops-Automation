@@ -20,7 +20,7 @@ pipeline {
             steps {
                 echo "Checking out Backend Code"
                 git branch: "${params.GIT_BRANCH}",
-                  url: ''
+                  url: 'https://github.com/sayaliparhar/Devops-Automation.git'
                 echo "Checkout Completed"
             }
         }
