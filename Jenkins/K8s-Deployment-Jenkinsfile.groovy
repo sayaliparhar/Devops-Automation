@@ -5,7 +5,7 @@ pipeline {
 
     environment {
         NAMESPACE = 'coding-cloud'
-        DOCKER_USERNAME = 'pritam44'
+        DOCKER_USERNAME = 'parharsayali'
     }
 
     parameters {

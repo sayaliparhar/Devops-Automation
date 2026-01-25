@@ -11,7 +11,7 @@ pipeline {
     }
 
     parameters {
-        string(name: 'DOCKER_USERNAME', defaultValue: 'pritam44')
+        string(name: 'DOCKER_USERNAME', defaultValue: 'parharsayali')
         string(name: 'GIT_BRANCH', defaultValue: 'master')
     }
 
@@ -20,7 +20,7 @@ pipeline {
             steps {
                 echo "Checking Out Frontend Code"
                 git branch: "${params.GIT_BRANCH}",
-                  url: 'https://github.com/Pritam-Phadtare/Edutech-Platform-DevOps-Automation.git'
+                  url: ''
                 echo "Checkout Completed"   
             }
         }
