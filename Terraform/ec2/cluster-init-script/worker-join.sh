@@ -31,3 +31,11 @@ bash /tmp/cluster-join-command.sh
 check_status "Running Join Command"
 
 exit 0
+
+# Install dependencies and OpenJDK 21
+echo "Installing fontconfig and OpenJDK 21..."
+sudo apt install -y fontconfig openjdk-21-jre
+echo "Checking Java version..."
+java -version
+
+echo "--- Installation Complete! ---"

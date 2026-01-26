@@ -63,3 +63,17 @@ sleep 30
 sudo -u ubuntu kubectl get pods -n kube-system | grep calico || true
 
 exit 0
+
+# 2 Install java
+
+# Update package lists
+echo "Updating system packages..."
+sudo apt update -y
+
+# Install dependencies and OpenJDK 21
+echo "Installing fontconfig and OpenJDK 21..."
+sudo apt install -y fontconfig openjdk-21-jre
+echo "Checking Java version..."
+java -version
+
+echo "--- Installation Complete! ---"
