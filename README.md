@@ -333,39 +333,7 @@ Contributions are welcome! Please follow these steps:
 
 ## 👥 Authors
 
-- **Pritam Phdatare** - *Initial work* - [YourGitHub](https://github.com/Pritam-Phadtare)
-
----
-
-## 🙏 Acknowledgments
-
-- Kubernetes documentation and community
-- AWS documentation
-- Jenkins community plugins
-- Open source contributors
-
-## 📞 Support
-
-For questions and support:
-- 📧 Email: pritamphadtare74@gmail.com
-- 💬 GitHub Issues: [Create an issue](https://github.com/Pritam-Phadtare/Edutech-Platform-DevOps-Automation/issues)
-- 📖 Documentation: [Wiki](https://github.com/Pritam-Phadtare/Edutech-Platform-DevOps-Automation/wiki)
-
----
-
-## 📊 Project Stats
-
-![GitHub stars](https://img.shields.io/github/stars/Pritam-Phadtare/Edutech-Platform-DevOps-Automation
-?style=social)
-
-![GitHub forks](https://img.shields.io/github/forks/Pritam-Phadtare/Edutech-Platform-DevOps-Automation
-?style=social)
-
-![GitHub issues](https://img.shields.io/github/issues/Pritam-Phadtare/Edutech-Platform-DevOps-Automation
-)
-
-![GitHub pull requests](https://img.shields.io/github/issues-pr/Pritam-Phadtare/Edutech-Platform-DevOps-Automation
-)
+- **Sayali Parhar** - *Initial work* - [YourGitHub](https://github.com/sayaliparhar)
 
 ---
 
